@@ -8,7 +8,7 @@ fm_sa_local_cf:
   loadplugin:
     - 'Mail::SpamAssassin::Plugin::Shortcircuit'
   options:
-    - { key: report_hostname, value: "{{ ansible_fqdn }}" }
+    - { key: report_hostname, value: "{{ ansible_facts['fqdn'] }}" }
   welcomelist:
     - { subkey: from, value: joe@example.com }
   add_header:

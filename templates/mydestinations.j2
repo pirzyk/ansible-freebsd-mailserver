@@ -1,4 +1,4 @@
-# {{ ansible_managed }}
+# Ansible managed
 {% for item in postfix_main_cf_mydestination_pcre %}
 /^{{ item }}$/ ACCEPT
 {% endfor %}

@@ -20,6 +20,3 @@ galaxy_info:
     - spf
     - dkim
 dependencies: []
-collections:
-  - community.crypto
-  - community.general

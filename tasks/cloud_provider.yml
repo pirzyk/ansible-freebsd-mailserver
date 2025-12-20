@@ -3,7 +3,7 @@
 - name: "Rcconf: Configure hostname in /etc/rc.digitalocean.d/droplet.conf"
   when:
     - digitalocean | bool
-    - ansible_distribution_major_version is version('11', '<')
+    - ansible_facts['distribution_major_version'] is version('11', '<')
   tags: fm-cloud-do
   ansible.builtin.lineinfile:
     dest: /etc/rc.digitalocean.d/droplet.conf

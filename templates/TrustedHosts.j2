@@ -1,8 +1,8 @@
-# {{ ansible_managed }}
+# Ansible managed
 {% for domain in fm_dkim_domains_localhost %}
 {{ domain }}
 {% endfor %}
 {% for domain in fm_dkim_domains %}
 {{ domain.name }}
 {% endfor %}
-{{ ansible_default_ipv4.address }}
+{{ ansible_facts['default_ipv4']['address'] }}

@@ -1,4 +1,4 @@
-# {{ ansible_managed }}
+# Ansible managed
 {% for plugin in fm_sa_local_cf.loadplugin | default([]) %}
 loadplugin {{ plugin }}
 {% endfor %}

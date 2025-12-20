@@ -1,4 +1,4 @@
-# {{ ansible_managed }}
+# Ansible managed
 {% for domain in fm_dkim_domains %}
 *@{{ domain.name }} {{ domain.selector }}._domainkey.{{ domain.name }}
 {% if fm_dkim_sign_subdomains %}
